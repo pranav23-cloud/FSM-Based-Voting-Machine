@@ -38,7 +38,7 @@ IDLE
 
 ## Block Diagram
 
-![FSM](images/block_diagram.jpeg)
+![FSM](images/Block_diagram.jpeg)
 
 
 ---
