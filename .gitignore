@@ -1,0 +1,12 @@
+# Compiled output
+vote_sim
+*.out
+
+# GTKWave generated files
+dump.vcd
+
+# GTKWave save files
+*.gtkw
+
+# Temporary files
+*.log
